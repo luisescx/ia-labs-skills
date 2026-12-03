@@ -1,18 +1,14 @@
 ---
 name: message-commits
 description: >-
-  Use when creating or reviewing a commit message from staged changes —
-  analyzes the git diff and proposes a Conventional Commits title. Triggers on
-  requests like "write the commit message for this", "what message should I use
-  for this diff?", "generate a commit message for the staged changes", "review
-  this commit message", "turn 'fixed the login' into a conventional commit",
-  "summarize what I staged into a one-line commit subject", or "what type and
-  scope should I use here?". Do NOT use to review code
-  CORRECTNESS, bugs, security, or test coverage of the diff — that is
-  team-code-review. Produces a single type(scope): description line (e.g.
-  feat(auth): add JWT token-based user authentication, fix(payment): resolve bug
-  in payment processing, docs(readme): update installation instructions), ready
-  for git commit.
+  Use when asked to create, suggest, generate, summarize, or revise a commit
+  message, title, or subject from staged changes, a diff, or a description of
+  completed work. Also use to review an existing commit message for clarity or
+  format, or to suggest its type and scope. Requests may ask for a Conventional
+  Commit line or help naming a commit without saying "commit message".
+  Do not use to review a diff for correctness, security, or test coverage. Do not use when the user only wants an explanation
+  of a diff or asks you to execute the commit. Produces one ready-to-use line in
+  the format type(scope): description.
 ---
 
 # Message Commits
